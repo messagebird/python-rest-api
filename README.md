@@ -1,5 +1,10 @@
-MessageBird's REST API for Python
-=================================
+MessageBird REST API for Python (legacy)
+=========================================
+
+> **Starting a new project?** Use [`messagebird-sdk`](https://pypi.org/project/messagebird-sdk/), Bird's official Python SDK for email, SMS and WhatsApp: `pip install messagebird-sdk` · [Quickstart](https://bird.com/docs/get-started/quickstarts/python/email) · [Docs](https://bird.com/docs/sdks/python)
+>
+> **Already using MessageBird?** This package keeps working with the MessageBird REST API (`rest.messagebird.com`) and your existing access keys. Keys don't carry over: Bird API keys (`bk_…`, `bm_…`) work only with `messagebird-sdk`.
+
 This repository contains the open source Python client for MessageBird's REST API. Documentation can be found at: https://developers.messagebird.com/.
 
 Requirements
